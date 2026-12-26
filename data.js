@@ -89,105 +89,105 @@ const GALLERY = [
   "cat": "Network",
   "title": "SonicWALL Site-to-Site VPN Setup",
   "line": "Linked two offices so staff can securely reach shared resources.",
-  "image": "./assets/uploads/1798269750397-VPN.jpg",
+  "image": "./assets/uploads/1798286498394-VPN.webp",
   "video": ""
  },
  {
   "cat": "Cloud",
   "title": "Microsoft Intune Autopilot Deployment",
   "line": "Prepared new laptops to set themselves up with company policies.",
-  "image": "./assets/uploads/1798269818155-Intune-Autopilot.jpg",
+  "image": "./assets/uploads/1798286508888-Intune-Autopilot.webp",
   "video": ""
  },
  {
   "cat": "Cloud",
   "title": "Microsoft 365 Admin Dashboard",
   "line": "Organised users and licences for simpler daily administration.",
-  "image": "./assets/uploads/1798269834390-MS-Onboarding.jpg",
+  "image": "./assets/uploads/1798286554536-Autopilot.webp",
   "video": ""
  },
  {
   "cat": "Hardware",
   "title": "Workstation Hardware Deployment",
   "line": "Delivered tested computers ready for users on day one.",
-  "image": "./assets/uploads/1798269867039-Workstation.jpg",
+  "image": "./assets/uploads/1798286593687-Intune.webp",
   "video": ""
  },
  {
   "cat": "Network",
   "title": "Home Lab Network Setup",
   "line": "Built a safe space to practise routing and troubleshooting.",
-  "image": "./assets/uploads/1798270119259-CISCO-Switch.jpg",
+  "image": "./assets/uploads/1798286605142-Workstation.webp",
   "video": ""
  },
  {
   "cat": "Video",
   "title": "Self-Service Password Reset Walkthrough",
   "line": "Shows users how to get back into their accounts without a ticket.",
-  "image": "./assets/uploads/1798273734474-image_67e9dd25.jpg",
+  "image": "./assets/uploads/1798286682983-Firewall-Trouble.webp",
   "video": ""
  },
  {
   "cat": "video",
   "title": "Active Directory User Onboarding",
   "line": "Walks through creating an account with the right group access.",
-  "image": "./assets/uploads/1798270190615-Autopilot.jpg",
+  "image": "./assets/uploads/1798286640875-MS-Onboarding.webp",
   "video": ""
  },
  {
   "cat": "photo",
   "title": "Photo ",
   "line": "Add a short caption for this photo.",
-  "image": "./assets/uploads/1798281584000-2026_09_18_12_19_09_IMG_4888.jpg",
+  "image": "./assets/uploads/1798285287526-Photo-2.webp",
   "video": ""
  },
  {
   "cat": "photo",
   "title": "Photo ",
   "line": "Add a short caption for this photo.",
-  "image": "./assets/uploads/1798281592834-2026_09_18_17_18_10_IMG_4897.jpg",
+  "image": "./assets/uploads/1798285296361-Photo-4.webp",
   "video": ""
  },
  {
   "cat": "photo",
   "title": "Photo ",
   "line": "Add a short caption for this photo.",
-  "image": "./assets/uploads/1798281600325-2026_09_18_17_18_34_IMG_4900.jpg",
+  "image": "./assets/uploads/1798285303804-Photo-5.webp",
   "video": ""
  },
  {
   "cat": "photo",
   "title": "Awarded",
   "line": "",
-  "image": "./assets/uploads/1798281607009-2025_12_06_10_07_44_IMG_2136.jpg",
+  "image": "./assets/uploads/1798285310836-award.webp",
   "video": ""
  },
  {
   "cat": "photo",
   "title": "Practice Lab",
   "line": "",
-  "image": "./assets/uploads/1798281614220-Project-1.jpg",
+  "image": "./assets/uploads/1798285318632-Project-1.webp",
   "video": ""
  },
  {
   "cat": "photo",
   "title": "GISEC GLOBAL 2026 UAE",
   "line": "",
-  "image": "./assets/uploads/1798281623310-2026_09_16_15_16_34_IMG_4879.jpg",
+  "image": "./assets/uploads/1798285327147-Photo1.webp",
   "video": ""
  },
  {
   "cat": "photo",
   "title": "GISEC GLOBAL 2026 UAE",
   "line": "",
-  "image": "./assets/uploads/1798281639964-Image-01.jpg",
+  "image": "./assets/uploads/1798285334885-Photo-3.webp",
   "video": ""
  },
  {
   "cat": "photo",
   "title": "EIT Team 2025",
   "line": "",
-  "image": "./assets/uploads/1798281866265-2025_12_27_16_45_43_IMG_2461.jpg",
+  "image": "./assets/uploads/1798285341842-team.webp",
   "video": ""
  }
 ];
