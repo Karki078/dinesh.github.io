@@ -1,7 +1,7 @@
 const PROJECTS = [
  {
   "title": "Microsoft 365 Migration",
-  "image": "./assets/uploads/1798273017630-Autopilot.jpg",
+  "image": "./assets/uploads/1798287862136-image_67e9dd25.webp",
   "line": "Planned and moved mailboxes and files to Microsoft 365.",
   "what": "A move from older email and file storage to Microsoft 365.",
   "why": "To give staff reliable access from anywhere and reduce upkeep.",
@@ -22,7 +22,7 @@ const PROJECTS = [
  },
  {
   "title": "Intune Device Rollout",
-  "image": "./assets/uploads/1798273081677-Intune-Autopilot.jpg",
+  "image": "./assets/uploads/1798287889807-Intune-Autopilot.webp",
   "line": "Set up enrolment and policies for company laptops.",
   "what": "A standard, managed laptop setup using Microsoft Intune.",
   "why": "Manual setup was slow and inconsistent.",
@@ -43,7 +43,7 @@ const PROJECTS = [
  },
  {
   "title": "Firewall Hardening",
-  "image": "./assets/uploads/1798273105923-Firewall.jpg",
+  "image": "./assets/uploads/1798287912964-Firewall-Trouble.webp",
   "line": "Reviewed and tightened firewall rules.",
   "what": "A review of firewall rules and remote access settings.",
   "why": "Old and overly broad rules increase risk.",
@@ -64,7 +64,7 @@ const PROJECTS = [
  },
  {
   "title": "Active Directory Cleanup",
-  "image": "./assets/uploads/1798273118332-AD-Cleanup.jpg",
+  "image": "./assets/uploads/1798287927096-AD-Cleanup.webp",
   "line": "Organised accounts, groups and access rights.",
   "what": "A tidy-up of users, groups and permissions.",
   "why": "Stale accounts and unclear access cause sign-in problems and risk.",
@@ -103,7 +103,7 @@ const GALLERY = [
   "cat": "Cloud",
   "title": "Microsoft 365 Admin Dashboard",
   "line": "Organised users and licences for simpler daily administration.",
-  "image": "./assets/uploads/1798286554536-Autopilot.webp",
+  "image": "./assets/uploads/1798288182282-Workstation.webp",
   "video": ""
  },
  {
